@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title></title>
+		<link rel="stylesheet" href="css/bootstrap.min.css">
+		<script defer src="js/fontawesome-all.min.js"></script>
+	</head>
+	<body>
+		<nav class="navbar navbar-expand-lg navbar-light bg-light">
+			<div class="container">
+				<a class="navbar-brand" href="index.html">
+					<img class="rounded-circle align-middle me-2" 
+					src="img/50x50.png" alt="Profile Picture">
+					Portfolio
+				</a>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="navbar">
+					<ul class="navbar-nav ms-auto">
+						<li class="nav-item active" aria-current="page">
+							<a class="nav-link" href="index.html">Home</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="portfolio-overview.html">Portfolio</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+        <!--Конец меню-->
+		<div class="container mt-4">
+			<div class="container mt-4">
+				<h2 class="display-4 mb-4">
+					Firstname Lastname
+					<small class="d-block text-muted">
+					Job Position
+					</small>
+				</h2>
+				<div class="row mb-4">
+					<div class="col-12 col-lg-6 mb-4 mb-lg-0">
+						<img src="img/690x400.png" class="img-fluid rounded" alt="...">
+					</div>
+					<div class="col-12 col-lg-6">
+						<h3>About</h3>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+							sed do eiusmod tempor incididunt ut labore et dolore
+							 magna aliqua. Ut enim ad minim veniam, quis nostrud 
+							 exercitation ullamco laboris nisi ut aliquip ex ea 
+							 commodo consequat. Duis aute irure dolor in reprehenderit
+							in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+							Excepteur sint occaecat cupidatat non proident, sunt in culpa
+							qui officia deserunt mollit anim id est laborum.</p>
+					</div>
+				</div>
+			</div>
+
+			<!--Блок с проектами-->
+			<h3>Featured Projects</h3>
+			<div class="div row mb-4">
+
+				<div class="col-12 col-md-6 col-xl-3 mb-4">
+					<a href="...">
+						<figure class="figure">
+							<img src="img/510x400.png" class="figure-img img-fluid rounded" alt="">
+							<figcaption class="figure-caption">A caption for the above image.</figcaption>
+						</figure>
+					</a>
+				</div>
+				<div class="col-12 col-md-6 col-xl-3 mb-4">
+					<a href="...">
+						<figure class="figure">
+							<img src="img/510x400.png" class="figure-img img-fluid rounded" alt="...">
+							<figcaption class="figure-caption">A caption for the above image.</figcaption>
+						</figure>
+					</a>
+				</div>
+				<div class="col-12 col-md-6 col-xl-3 mb-4">
+					<a href="...">
+						<figure class="figure">
+							<img src="img/510x400.png" class="figure-img img-fluid rounded" alt="...">
+							<figcaption class="figure-caption">A caption for the above image.</figcaption>
+						</figure>
+					</a>
+				</div>
+				<div class="col-12 col-md-6 col-xl-3 mb-4">
+					<a href="...">
+						<figure class="figure">
+							<img src="img/510x400.png" class="figure-img img-fluid rounded" alt="...">
+							<figcaption class="figure-caption">A caption for the above image.</figcaption>
+						</figure>
+					</a>
+				</div>
+				
+			</div>
+
+			<!--Блок с отзывами-->
+			<h3>Testimonials</h3>
+			<div class="row mb-4">
+				<div class="col-12 col-lg-4">
+					<figure>
+						<blockquote class="blockquote">
+						<p>A well-known quote, contained in a blockquote element.</p>
+						</blockquote>
+						<figcaption class="blockquote-footer">
+						Firstname Lastname
+						</figcaption>
+					</figure>
+				</div>
+				<div class="col-12 col-lg-4">
+					<figure>
+						<blockquote class="blockquote">
+						<p>A well-known quote, contained in a blockquote element.</p>
+						</blockquote>
+						<figcaption class="blockquote-footer">
+						Firstname Lastname
+						</figcaption>
+					</figure>
+				</div>
+				<div class="col-12 col-lg-4">
+					<figure>
+						<blockquote class="blockquote">
+						<p>A well-known quote, contained in a blockquote element.</p>
+						</blockquote>
+						<figcaption class="blockquote-footer">
+						Firstname Lastname
+						</figcaption>
+					</figure>
+				</div>
+		
+			</div>
+			<!--Форма обратной связи-->
+			<h3>Contact me</h3>
+			<form class="mb-4">
+				<div class="row">
+					<div class="col-12 col-md-6">
+						<div class="mb-3">
+							<label for="name" class="form-label">Name</label>
+							<input id="name" type="text" class="form-control"  placeholder="Enter your name">
+						  </div>
+						  <div class="mb-3">
+							<label for="email" class="form-label">Email</label>
+							<input input id="email" type="email" class="form-control" placeholder="Enter your email">
+						  </div>
+					</div>
+					<div class="col-12 col-md-6">
+						<div class="mb-3">
+							<label for="message" class="form-label">Message</label>
+							<textarea id="message" type="text" class="form-control" rows="4" placeholder="Enter your message"></textarea>
+						  </div>
+					</div>
+				</div>
+				<button type="submit" class="btn btn-primary">Send Message</button>
+			  </form>
+		</div>
+		<!-- Конец основного блока-->
+        <footer class="bg-light py-4">
+			<div class="container">
+				<div class="row">
+					<div class="col-12 col-md-6 col-xl-3">
+						<div class="d-flex align-items-center mb-2">
+							<i class="fas fa-code"></i>
+							<h5 class="m-0">Code</h5>
+						</div>
+						<ul class="list-unstyled">
+							<li><i class="fab fa-fw fa-github text-muted"></i>
+								<a href="#">Github</a>
+							</li>
+							<li><i class="fab fa-fw fa-codepen text-muted"></i>
+								<a href="#">CodePen</a>
+							</li>
+							<li><i class="fab fa-fw fa-stack-overflow text-muted"></i>
+								<a href="#">Stackoverflow</a>
+							</li>
+						</ul>
+						</div>
+
+						<div class="col-12 col-md-6 col-xl-3">
+							<div class="d-flex align-items-center mb-2">
+								<i class="fas fa-paint-brush"></i>
+								<h5 class="m-0">Design</h5>
+							</div>
+							<ul class="list-unstyled">
+								<li><i class="fab fa-fw fa-behance text-muted"></i>
+									<a href="#">Behance</a>
+								</li>
+								<li><i class="fab fa-fw fa-dribbble text-muted"></i>
+									<a href="#">Dribbble</a>
+								</li>
+							
+							</ul>
+							</div>
+							<div class="col-12 col-md-6 col-xl-3">
+								<div class="d-flex align-items-center mb-2">
+									<i class="fas fa-images"></i>
+									<h5 class="m-0">Photography</h5>
+								</div>
+								<ul class="list-unstyled">
+									<li><i class="fab fa-fw fa-flickr text-muted"></i>
+										<a href="#">Flickr</a>
+									</li>
+									<li><i class="fab fa-fw fa-instagram text-muted"></i>
+										<a href="#">Instagram</a>
+									</li>
+						
+								</ul>
+								</div>
+								<div class="col-12 col-md-6 col-xl-3">
+									<div class="d-flex align-items-center mb-2">
+										<i class="fas fa-video"></i>
+										<h5 class="m-0">Video</h5>
+									</div>
+									<ul class="list-unstyled">
+										<li><i class="fab fa-fw fa-youtube text-muted"></i>
+											<a href="#">Youtube</a>
+										</li>
+										<li><i class="fab fa-fw fa-vimeo text-muted"></i>
+											<a href="#">Vimeo</a>
+										</li>
+									</ul>
+									</div>
+
+				</div>
+				<p class="text-center mb-0">&copy; 2025 Firstname Lastname. All rights reserverd.</p>
+			</div>
+		</footer>
+		<script src="js/bootstrap.bundle.min.js"></script>
+	</body>
+</html>
